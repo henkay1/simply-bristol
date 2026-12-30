@@ -82,14 +82,55 @@
     return '$' + (cents / 100).toFixed(cents % 100 === 0 ? 0 : 2);
   }
 
-  // Products without a photo yet get a quiet monogram tile in the site palette.
-  var PLACEHOLDER = 'data:image/svg+xml,' + encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c1c1f"/><stop offset="1" stop-color="#0c0c0e"/></linearGradient></defs>' +
-    '<rect width="400" height="400" fill="url(#g)"/><g fill="none" stroke="#d7d8dc" stroke-opacity=".55" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(140 140) scale(5)"><path d="M3 11 12 3l9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></g></svg>');
+  // Products without a photo yet get a styled tile: the category's line icon
+  // and the product name, in the site palette. Add an Unsplash photo ID to the
+  // product's "image" field in data/products.json to replace it.
+  var CATEGORY_ICONS = {
+    sets: '<rect x="3" y="9" width="18" height="12"/><path d="M2 9h20M12 9v12M12 9S10 4 7.5 5 7 9 12 9c5 0 6.5-3 4.5-4S12 9 12 9"/>',
+    kitchen: '<path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-1.5 1-1.5 1-3M12 7c0-1.5 1-1.5 1-3M16 7c0-1.5 1-1.5 1-3"/>',
+    organization: '<path d="M4 9h16l-1.5 11h-13z"/><path d="M8 9V6a4 4 0 0 1 8 0v3M6 13h12M6.5 16.5h11"/>',
+    decor: '<path d="M9 3h6M10 3v4c-3 1.5-4 4-4 7a6 6 0 0 0 12 0c0-3-1-5.5-4-7V3"/>',
+    bath: '<path d="M4 4h12v16H4z"/><path d="M16 7h4v13h-4M4 9h12M4 12h12"/>',
+    'dollar-bin': '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/>'
+  };
+  var CATEGORY_TINTS = { sets: '#1d1c1b', kitchen: '#1b1c1d', organization: '#1c1b1d', decor: '#1d1d1c', bath: '#1b1d1d', 'dollar-bin': '#1c1c1c' };
+
+  function wrapWords(text, max) {
+    var lines = [], line = '';
+    String(text).split(/\s+/).forEach(function (w) {
+      if (line && (line + ' ' + w).length > max) { lines.push(line); line = w; } else line = line ? line + ' ' + w : w;
+    });
+    if (line) lines.push(line);
+    return lines.slice(0, 3);
+  }
+
+  var placeholderCache = {};
+  function placeholderFor(p) {
+    if (placeholderCache[p.id]) return placeholderCache[p.id];
+    var x = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+    var lines = wrapWords(p.name, 18);
+    var startY = 268 - (lines.length - 1) * 17;
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">' +
+      '<defs><radialGradient id="g" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="' + (CATEGORY_TINTS[p.category] || '#1c1c1f') + '"/><stop offset="1" stop-color="#0b0b0d"/></radialGradient></defs>' +
+      '<rect width="400" height="400" fill="url(#g)"/>' +
+      '<rect x="18.5" y="18.5" width="363" height="363" fill="none" stroke="#fff" stroke-opacity=".08"/>' +
+      '<g fill="none" stroke="#e4e4e7" stroke-opacity=".7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" transform="translate(164 108) scale(3)">' +
+      (CATEGORY_ICONS[p.category] || CATEGORY_ICONS.decor) + '</g>' +
+      '<path d="M170 232h60" stroke="#fff" stroke-opacity=".22"/>' +
+      lines.map(function (l, i) {
+        return '<text x="200" y="' + (startY + i * 34) + '" text-anchor="middle" font-family="Georgia, \'Times New Roman\', serif" font-size="25" letter-spacing="1.5" fill="#ececee">' + x(l) + '</text>';
+      }).join('') +
+      '<text x="200" y="352" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="4" fill="#9a9a9f">SIMPLY BRISTOL</text>' +
+      '</svg>';
+    return (placeholderCache[p.id] = 'data:image/svg+xml,' + encodeURIComponent(svg));
+  }
 
   function imgUrl(photo, w, h) {
-    if (!photo) return PLACEHOLDER;
     return 'https://images.unsplash.com/' + photo + '?auto=format&fit=crop&w=' + w + (h ? '&h=' + h : '') + '&q=75';
+  }
+
+  function productImg(p, w, h) {
+    return p.image ? imgUrl(p.image, w, h) : placeholderFor(p);
   }
 
   function storageGet(key, fallback) {
@@ -416,7 +457,7 @@
     return '<article class="glass product-card reveal">' +
       '<button class="product-media" type="button" data-quickview="' + esc(p.id) + '" aria-label="View details for ' + esc(p.name) + '">' +
       (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') +
-      '<img src="' + imgUrl(p.image, 640, 640) + '" alt="' + esc(p.alt) + '" loading="lazy" width="640" height="640"></button>' +
+      '<img src="' + productImg(p, 640, 640) + '" alt="' + esc(p.alt) + '" loading="lazy" width="640" height="640"></button>' +
       '<div class="product-body">' +
       '<div class="product-cat">' + esc(data.catNames[p.category] || '') + '</div>' +
       '<h3 class="product-title">' + esc(p.name) + '</h3>' +
@@ -460,7 +501,7 @@
     dlg.innerHTML =
       '<button class="qv-close" type="button" aria-label="Close">&times;</button>' +
       '<div class="qv-grid">' +
-      '<img src="' + imgUrl(p.image, 900, 1000) + '" alt="' + esc(p.alt) + '">' +
+      '<img src="' + productImg(p, 900, 1000) + '" alt="' + esc(p.alt) + '">' +
       '<div class="qv-body">' +
       '<div class="product-cat">' + esc(data.catNames[p.category] || '') + '</div>' +
       '<h2 style="font-size:clamp(1.8rem,3vw,2.4rem)">' + esc(p.name) + '</h2>' +
@@ -584,7 +625,7 @@
         items.map(function (i) {
           var p = data.byId[i.id];
           return '<div class="cart-item" data-id="' + esc(p.id) + '">' +
-            '<img src="' + imgUrl(p.image, 200, 200) + '" alt="' + esc(p.alt) + '" loading="lazy">' +
+            '<img src="' + productImg(p, 200, 200) + '" alt="' + esc(p.alt) + '" loading="lazy">' +
             '<div><div class="product-cat">' + esc(data.catNames[p.category]) + '</div><h3>' + esc(p.name) + '</h3>' +
             '<div class="muted" style="font-size:.9rem">' + money(p.price) + ' each</div>' +
             '<div class="cart-item-controls"><div class="qty">' +

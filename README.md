@@ -27,7 +27,7 @@ Customers add items to their bag and pay for everything in **one Stripe checkout
 
 1. Merge this branch into `main`.
 2. In the repository, go to **Settings → Pages**. Set **Source** to *Deploy from a branch*, choose **`main`** and **`/ (root)`**, and save.
-3. Under **Custom domain**, enter `simplybristol.com` and save. The `CNAME` file in this repo already contains it. Once DNS is working (step 2), tick **Enforce HTTPS**.
+3. The site works right away at `https://henkay1.github.io/simply-bristol/`. When your domain is ready, enter `simplybristol.com` under **Custom domain** and save (do this after step 2, so the site never points at a domain that isn't set up yet). Once DNS is working, tick **Enforce HTTPS**.
 
 GitHub Pages is only free for public repositories unless you have a paid GitHub plan.
 
