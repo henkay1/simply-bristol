@@ -93,7 +93,7 @@ async function createCheckout(request, env, siteUrl, cors) {
         unit_amount: product.price,
         product_data: {
           name: product.name,
-          images: [`https://images.unsplash.com/${product.image}?auto=format&fit=crop&w=800&q=80`],
+          ...(product.image ? { images: [`https://images.unsplash.com/${product.image}?auto=format&fit=crop&w=800&q=80`] } : {}),
           metadata: { product_id: product.id },
         },
       },

@@ -82,7 +82,13 @@
     return '$' + (cents / 100).toFixed(cents % 100 === 0 ? 0 : 2);
   }
 
+  // Products without a photo yet get a quiet monogram tile in the site palette.
+  var PLACEHOLDER = 'data:image/svg+xml,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c1c1f"/><stop offset="1" stop-color="#0c0c0e"/></linearGradient></defs>' +
+    '<rect width="400" height="400" fill="url(#g)"/><g fill="none" stroke="#d7d8dc" stroke-opacity=".55" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" transform="translate(140 140) scale(5)"><path d="M3 11 12 3l9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></g></svg>');
+
   function imgUrl(photo, w, h) {
+    if (!photo) return PLACEHOLDER;
     return 'https://images.unsplash.com/' + photo + '?auto=format&fit=crop&w=' + w + (h ? '&h=' + h : '') + '&q=75';
   }
 
@@ -466,7 +472,7 @@
       '<div class="qty"><button type="button" data-step="-1" aria-label="Decrease quantity">&minus;</button>' +
       '<input type="number" min="1" max="' + MAX_QTY + '" value="1" aria-label="Quantity"><button type="button" data-step="1" aria-label="Increase quantity">+</button></div>' +
       '<button class="btn" type="button" data-qv-add>Add to bag</button></div>' +
-      '<p class="credit">Photo: <a href="https://unsplash.com/@' + esc(p.credit.username) + utm + '" target="_blank" rel="noopener">' + esc(p.credit.name) + '</a> on <a href="https://unsplash.com/' + utm + '" target="_blank" rel="noopener">Unsplash</a></p>' +
+      (p.image && p.credit && p.credit.username ? '<p class="credit">Photo: <a href="https://unsplash.com/@' + esc(p.credit.username) + utm + '" target="_blank" rel="noopener">' + esc(p.credit.name) + '</a> on <a href="https://unsplash.com/' + utm + '" target="_blank" rel="noopener">Unsplash</a></p>' : '') +
       '</div></div>';
     var input = $('input', dlg);
     $all('[data-step]', dlg).forEach(function (b) {
