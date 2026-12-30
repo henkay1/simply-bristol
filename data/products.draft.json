@@ -1,0 +1,676 @@
+{
+  "currency": "usd",
+  "categories": [
+    {
+      "id": "sets",
+      "name": "Sets"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen & Dining"
+    },
+    {
+      "id": "organization",
+      "name": "Storage & Organization"
+    },
+    {
+      "id": "decor",
+      "name": "Home Décor"
+    },
+    {
+      "id": "bath",
+      "name": "Bath & Linens"
+    },
+    {
+      "id": "dollar-bin",
+      "name": "Dollar Bin"
+    }
+  ],
+  "products": [
+    {
+      "id": "pantry-reset-set",
+      "name": "The Pantry Reset",
+      "category": "sets",
+      "price": 5800,
+      "compareAt": 6800,
+      "badge": "Set",
+      "featured": true,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "glass jars pantry",
+      "description": "Everything you need to turn a crowded pantry into calm, labelled, easy-to-reach rows.",
+      "includes": [
+        "Airtight Glass Canister Trio",
+        "Spice Jar Set",
+        "Pantry Turntable",
+        "Pantry Label Sheet"
+      ],
+      "details": [
+        "Ships in one box",
+        "Labels pre-printed in a clean serif type"
+      ]
+    },
+    {
+      "id": "closet-refresh-set",
+      "name": "The Closet Refresh",
+      "category": "sets",
+      "price": 6400,
+      "compareAt": 7800,
+      "badge": "Set",
+      "featured": true,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "organized closet hangers",
+      "description": "Matching hangers, tidy drawers, and a place for everything else. The quickest way to a closet you enjoy opening.",
+      "includes": [
+        "Velvet Hanger Set",
+        "Woven Storage Basket Pair",
+        "Clear Drawer Organizers"
+      ],
+      "details": [
+        "Ships in one box",
+        "Fits standard closet rods and drawers"
+      ]
+    },
+    {
+      "id": "bath-retreat-set",
+      "name": "The Bath Retreat",
+      "category": "sets",
+      "price": 5400,
+      "compareAt": 6600,
+      "badge": "Set",
+      "featured": true,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "bathroom towels spa",
+      "description": "Soft towels, a tidy counter, and a tray for the long soak you've been promising yourself.",
+      "includes": [
+        "Waffle Bath Towel Pair",
+        "Ceramic Soap Dispenser",
+        "Bamboo Bath Tray"
+      ],
+      "details": [
+        "A thoughtful housewarming or bridal-shower gift",
+        "Gift note available at checkout"
+      ]
+    },
+    {
+      "id": "housewarming-box",
+      "name": "The Housewarming Box",
+      "category": "sets",
+      "price": 5600,
+      "compareAt": 6800,
+      "badge": "Set",
+      "featured": true,
+      "image": "photo-1759563871375-d5b140f6646e",
+      "alt": "White gift box tied with ribbon and sealed with wax",
+      "credit": {
+        "name": "Laura Chouette",
+        "username": "laurachouette"
+      },
+      "_q": "gift box ribbon",
+      "description": "Our favourite welcome-home gift: something to serve on, something to dry with, and something to light the first evening.",
+      "includes": [
+        "Stoneware Serving Bowl",
+        "Linen Tea Towel Pair",
+        "Ivory Pillar Candle"
+      ],
+      "details": [
+        "Gift-wrapped at no extra cost",
+        "Gift note available at checkout"
+      ]
+    },
+    {
+      "id": "entryway-edit-set",
+      "name": "The Entryway Edit",
+      "category": "sets",
+      "price": 4200,
+      "compareAt": 5200,
+      "badge": "Set",
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "entryway hooks bench",
+      "description": "Keys, mail, bags and shoes, finally sorted. A small set that changes how coming home feels.",
+      "includes": [
+        "Oak Wall Hook Rail",
+        "Marble Catchall Tray",
+        "Woven Storage Basket Pair"
+      ],
+      "details": [
+        "Mounting hardware included",
+        "Ships in one box"
+      ]
+    },
+    {
+      "id": "glass-canister-trio",
+      "name": "Airtight Glass Canister Trio",
+      "category": "kitchen",
+      "price": 2800,
+      "featured": true,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "glass canisters bamboo lid",
+      "description": "Three clear borosilicate canisters with bamboo lids. Flour, sugar, and coffee have never looked so composed.",
+      "details": [
+        "Set of 3: 0.8 L, 1.2 L, 1.8 L",
+        "Silicone-sealed bamboo lids",
+        "Dishwasher-safe glass"
+      ]
+    },
+    {
+      "id": "stoneware-dinner-plates",
+      "name": "Matte Stoneware Dinner Plates",
+      "category": "kitchen",
+      "price": 4400,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "stoneware plates",
+      "description": "Hand-finished stoneware in a soft matte glaze: weighty, quiet, and made for everyday meals.",
+      "details": [
+        "Set of 4, 10.5 in",
+        "Microwave- and dishwasher-safe"
+      ]
+    },
+    {
+      "id": "stoneware-serving-bowl",
+      "name": "Stoneware Serving Bowl",
+      "category": "kitchen",
+      "price": 2400,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "ceramic serving bowl",
+      "description": "A generous, low serving bowl for salads, pasta, and fruit on the counter.",
+      "details": [
+        "11 in diameter",
+        "Dishwasher-safe"
+      ]
+    },
+    {
+      "id": "linen-tea-towels",
+      "name": "Linen Tea Towel Pair",
+      "category": "kitchen",
+      "price": 1600,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "linen tea towel kitchen",
+      "description": "Stonewashed linen that softens with every wash and dries glassware lint-free.",
+      "details": [
+        "Set of 2, 18 × 28 in",
+        "100% linen"
+      ]
+    },
+    {
+      "id": "acacia-serving-board",
+      "name": "Acacia Serving Board",
+      "category": "kitchen",
+      "price": 2600,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "wooden cutting board",
+      "description": "A solid acacia board with a carved handle, for slicing bread or setting out a spread.",
+      "details": [
+        "16 × 8 in",
+        "Hand-wash and oil occasionally"
+      ]
+    },
+    {
+      "id": "spice-jar-set",
+      "name": "Spice Jar Set",
+      "category": "kitchen",
+      "price": 2200,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "spice jars",
+      "description": "Twelve uniform glass jars with shaker inserts and printed labels. A drawer or shelf of spices that actually makes sense.",
+      "details": [
+        "Set of 12, 4 oz each",
+        "Includes 120 printed labels"
+      ]
+    },
+    {
+      "id": "woven-basket-pair",
+      "name": "Woven Storage Basket Pair",
+      "category": "organization",
+      "price": 3400,
+      "featured": true,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "woven storage basket",
+      "description": "Hand-woven seagrass baskets with sturdy handles, for throws, toys, towels, and everything in between.",
+      "details": [
+        "Set of 2: medium and large",
+        "Natural seagrass"
+      ]
+    },
+    {
+      "id": "clear-drawer-organizers",
+      "name": "Clear Drawer Organizers",
+      "category": "organization",
+      "price": 2400,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "drawer organizer",
+      "description": "Six stackable, non-slip trays in three sizes to bring order to kitchen, bath, and desk drawers.",
+      "details": [
+        "Set of 6, mix and match sizes",
+        "Non-slip silicone feet"
+      ]
+    },
+    {
+      "id": "velvet-hanger-set",
+      "name": "Velvet Hanger Set",
+      "category": "organization",
+      "price": 2200,
+      "featured": true,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "velvet hangers closet",
+      "description": "Slim, non-slip velvet hangers that save rail space and keep every piece exactly where you hung it.",
+      "details": [
+        "Set of 20",
+        "Swivel hook, holds up to 10 lb"
+      ]
+    },
+    {
+      "id": "pantry-turntable",
+      "name": "Pantry Turntable",
+      "category": "organization",
+      "price": 1800,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "lazy susan pantry",
+      "description": "A smooth-spinning turntable for oils, sauces, and spices, so nothing gets lost at the back of the shelf.",
+      "details": [
+        "10 in diameter",
+        "Raised edge keeps items in place"
+      ]
+    },
+    {
+      "id": "fabric-storage-bins",
+      "name": "Lidded Fabric Storage Bins",
+      "category": "organization",
+      "price": 2800,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "fabric storage boxes shelf",
+      "description": "Three structured linen-look bins with lids, for shelves, closets, and under the bed.",
+      "details": [
+        "Set of 3",
+        "Fold flat when not in use"
+      ]
+    },
+    {
+      "id": "under-sink-organizer",
+      "name": "Two-Tier Under-Sink Organizer",
+      "category": "organization",
+      "price": 2600,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "under sink organizer",
+      "description": "A sliding two-tier caddy that turns the cabinet under the sink into usable space.",
+      "details": [
+        "Fits standard cabinets",
+        "Pull-out lower drawer"
+      ]
+    },
+    {
+      "id": "glass-bud-vase",
+      "name": "Clear Glass Bud Vase",
+      "category": "decor",
+      "price": 1800,
+      "featured": true,
+      "image": "photo-1546387903-6d82d96ccca6",
+      "alt": "Eucalyptus stems in a clear glass vase",
+      "credit": {
+        "name": "Tim Chow",
+        "username": "rkdamedia"
+      },
+      "_q": "ceramic vase",
+      "description": "A simple clear glass vase for a single stem, a sprig of greenery, or a few eucalyptus branches.",
+      "details": [
+        "7 in tall",
+        "Hand-blown glass"
+      ]
+    },
+    {
+      "id": "ivory-pillar-candle",
+      "name": "Ivory Pillar Candle",
+      "category": "decor",
+      "price": 1600,
+      "featured": false,
+      "image": "photo-1707839568938-f9b50bb88454",
+      "alt": "Two white pillar candles on a table",
+      "credit": {
+        "name": "New Flame",
+        "username": "newflameco"
+      },
+      "_q": "white pillar candle",
+      "description": "An unscented pillar that burns clean and slow: warm light without the fragrance.",
+      "details": [
+        "3 × 6 in",
+        "Approx. 60-hour burn"
+      ]
+    },
+    {
+      "id": "textured-throw-pillow",
+      "name": "Textured Throw Pillow",
+      "category": "decor",
+      "price": 2400,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "throw pillow neutral",
+      "description": "A woven cotton cover with a feather-soft insert, in a neutral tone that works with everything.",
+      "details": [
+        "20 × 20 in",
+        "Removable, washable cover"
+      ]
+    },
+    {
+      "id": "knit-throw-blanket",
+      "name": "Chunky Knit Throw",
+      "category": "decor",
+      "price": 3800,
+      "featured": false,
+      "image": "photo-1640924409227-150d5805ef73",
+      "alt": "Soft textured blanket in black and white",
+      "credit": {
+        "name": "Bruno Guerrero",
+        "username": "pray4bokeh"
+      },
+      "_q": "knit throw blanket",
+      "description": "A soft, weighty knit throw for the end of the bed or the arm of the sofa.",
+      "details": [
+        "50 × 60 in",
+        "Machine-washable"
+      ]
+    },
+    {
+      "id": "marble-catchall-tray",
+      "name": "Marble Catchall Tray",
+      "category": "decor",
+      "price": 1600,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "marble tray",
+      "description": "A small marble tray for keys, rings, and the little things that otherwise go missing.",
+      "details": [
+        "6 × 4 in",
+        "Felt-lined base"
+      ]
+    },
+    {
+      "id": "oak-wall-hook-rail",
+      "name": "Oak Wall Hook Rail",
+      "category": "decor",
+      "price": 2200,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "wall hooks wood",
+      "description": "A solid oak rail with four peg hooks, for coats, bags, and hats by the door.",
+      "details": [
+        "24 in wide",
+        "Mounting hardware included"
+      ]
+    },
+    {
+      "id": "waffle-towel-pair",
+      "name": "Waffle Bath Towel Pair",
+      "category": "bath",
+      "price": 3600,
+      "featured": true,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "waffle towels",
+      "description": "Light, quick-drying cotton waffle towels that feel like a hotel, every day.",
+      "details": [
+        "Set of 2, 30 × 56 in",
+        "100% cotton"
+      ]
+    },
+    {
+      "id": "ceramic-soap-dispenser",
+      "name": "Ceramic Soap Dispenser",
+      "category": "bath",
+      "price": 1800,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "soap dispenser",
+      "description": "A matte ceramic dispenser with a brushed pump, for a counter that looks put together.",
+      "details": [
+        "12 oz",
+        "Refillable"
+      ]
+    },
+    {
+      "id": "bamboo-bath-tray",
+      "name": "Bamboo Bath Tray",
+      "category": "bath",
+      "price": 2800,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "bath tray",
+      "description": "An extendable bamboo tray with a book stand, a slot for a glass, and room for a candle.",
+      "details": [
+        "Extends 28 to 41 in",
+        "Water-resistant finish"
+      ]
+    },
+    {
+      "id": "linen-sheet-set",
+      "name": "Washed Linen Sheet Set",
+      "category": "bath",
+      "price": 8800,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "linen bedding",
+      "description": "Stonewashed linen sheets that breathe in summer, warm in winter, and get softer with every wash.",
+      "details": [
+        "Queen: fitted, flat, 2 pillowcases",
+        "100% washed linen"
+      ]
+    },
+    {
+      "id": "pantry-label-sheet",
+      "name": "Pantry Label Sheet",
+      "category": "dollar-bin",
+      "price": 300,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "labels jars",
+      "description": "Thirty water-resistant printed labels for jars, bins, and baskets.",
+      "details": [
+        "30 labels",
+        "Pantry and cleaning names"
+      ]
+    },
+    {
+      "id": "wooden-clothespins",
+      "name": "Wooden Clothespin Set",
+      "category": "dollar-bin",
+      "price": 200,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "wooden clothespins",
+      "description": "Twelve classic wooden clothespins for chip bags, notes, and photo strings.",
+      "details": [
+        "Set of 12",
+        "Natural birch"
+      ]
+    },
+    {
+      "id": "dish-brush",
+      "name": "Wooden Dish Brush",
+      "category": "dollar-bin",
+      "price": 400,
+      "featured": false,
+      "image": null,
+      "alt": "",
+      "credit": {
+        "name": "",
+        "username": ""
+      },
+      "_q": "wooden dish brush",
+      "description": "A beechwood dish brush with firm natural bristles.",
+      "details": [
+        "Beechwood handle",
+        "Natural bristles"
+      ]
+    },
+    {
+      "id": "single-tealight",
+      "name": "Single Tealight",
+      "category": "dollar-bin",
+      "price": 100,
+      "featured": false,
+      "image": "photo-1508093989287-061d64de7324",
+      "alt": "A single lit tealight candle",
+      "credit": {
+        "name": "Joanna Kosinska",
+        "username": "joannakosinska"
+      },
+      "_q": "tealight candle",
+      "description": "One unscented tealight for a little glow wherever you need it.",
+      "details": [
+        "Unscented",
+        "Burns about 4 hours"
+      ]
+    },
+    {
+      "id": "kraft-gift-tag",
+      "name": "Kraft Gift Tag",
+      "category": "dollar-bin",
+      "price": 100,
+      "featured": false,
+      "image": "photo-1573853019548-c38efdbc2f09",
+      "alt": "Presents wrapped in brown paper and twine with a gift tag",
+      "credit": {
+        "name": "Erica Marsland Huynh",
+        "username": "partyintheshire"
+      },
+      "_q": "kraft gift tag",
+      "description": "A kraft paper tag with twine: the finishing touch for any gift.",
+      "details": [
+        "Includes twine",
+        "Blank to write your own message"
+      ]
+    }
+  ]
+}
